@@ -1,0 +1,22 @@
+
+numpy<2.0.0
+langchain>=0.3.0,<0.4
+langchain-core>=0.3.0,<0.4
+langchain-community>=0.3.0,<0.4
+langchain-text-splitters>=0.3.0,<0.4
+langchain-google-genai>=2.0.0,<3.0
+langchain-huggingface>=0.1.0,<0.2
+langchain-chroma>=0.1.0,<0.3
+google-generativeai>=0.8.0,<1.0
+pypdf>=4.0.0,<6.0
+sentence-transformers>=2.7.0,<4.0
+chromadb>=0.5.0,<2.0
+nltk
+rouge-score
+scipy
+tqdm
+rank_bm25
+pytesseract
+Pillow
+pandas
+python-dotenv  # optional, for .env file support
