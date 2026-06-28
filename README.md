@@ -76,7 +76,7 @@ The proposed retrieval pipeline consists of the following stages:
 ## Overall Framework
 
 <p align="center">
-<img src="architecture/figure1_overall_framework.png" width="900">
+<img src="architecture/figure1_overall_architecture.png" width="900">
 </p>
 
 ---
@@ -84,7 +84,7 @@ The proposed retrieval pipeline consists of the following stages:
 ## Proposed Hybrid Hierarchical RAG
 
 <p align="center">
-<img src="architecture/figure2_hybrid_rag.png" width="700">
+<img src="architecture/figure2_advanced_rag.png" width="700">
 </p>
 
 ---
@@ -92,7 +92,7 @@ The proposed retrieval pipeline consists of the following stages:
 ## Experimental Evaluation Workflow
 
 <p align="center">
-<img src="architecture/figure3_evaluation_framework.png" width="750">
+<img src="architecture/figure3_evaluation_flow_architecture.png" width="750">
 </p>
 
 ---
